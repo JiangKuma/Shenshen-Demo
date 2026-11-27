@@ -8,11 +8,11 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r10**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r11**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
-- 压缩包约 59.5 MB，解压后 exe 约 130.8 MB
+- 压缩包约 58.4 MB，解压后 exe 约 130.9 MB
 - 未签名；SmartScreen 拦截时选择「更多信息 → 仍要运行」
 - 开发试玩版，存档格式在正式发布前仍可能调整
 
@@ -38,22 +38,24 @@
 
 ![办公室](assets/world-office.png)
 
+![领导办公室](assets/boss-office.png)
+
 ![对质装袋](assets/duel-pack.png)
 
 ![结局档案](assets/ending.png)
 
 ## 校验
 
-r10 压缩包 SHA-256：
+r11 压缩包 SHA-256：
 
 ```text
-5F818DD3E740AC72FE1AC23F38D3A6C367C6317E323899C544AAE190280FB7A6
+568B52CCE7972424A2FF50E90603C3F10761F1DA3F26575210A951CFBC03C933
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-1901AFE18B880EEEEE0B5B3A9BA9E2CEF1E5F1077DA193FB477F7E01D8B3D623
+E467367907E91DA1154CC7977BB7C51AA9E4A8BD932833514336405E53AB57A7
 ```
 
 ## 说明
