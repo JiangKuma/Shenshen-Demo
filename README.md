@@ -8,7 +8,7 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r13**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r14**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
@@ -24,6 +24,8 @@
 - 把对话里拿到的证据转成卡牌，在限时对质里拆穿口径
 - 七张地图各有不同脚下材质，对话时镜头会向说话人推近
 - 会议室补上木格顶棚、黄铜地毯内框、入口长毯和整套会议陈设
+- 茶水间补上木梁、黄铜灯轨、石材墙砖、水槽与吊柜灯带
+- 地铁站补上外露顶棚、站台信息层、售卖机灯箱、闸机状态灯与更克制的盲道
 - 主菜单的「试玩 5 分钟 Demo」可从第 3 天直接进入，不写正式存档
 
 ## 操作
@@ -44,22 +46,24 @@
 
 ![会议室](assets/world-meeting.png)
 
+![地铁站](assets/world-subway.png)
+
 ![对质装袋](assets/duel-pack.png)
 
 ![结局档案](assets/ending.png)
 
 ## 校验
 
-r13 压缩包 SHA-256：
+r14 压缩包 SHA-256：
 
 ```text
-7D22DD5E159F4A57E4B591B6835A9CDCD22372BD97B569B22BA87BFD0F967BF2
+B2221E25…5DE84A9B
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-CCA50D13060B14D7D820A2E2CF4FA8C3B79E9986E5F6A3B4E865BFCA9708CABF
+FD7C035B7C183B42C7C4D451E4187AA61E3AE9C02A0B7E36E913DCC4C0F3D99C
 ```
 
 ## 说明
