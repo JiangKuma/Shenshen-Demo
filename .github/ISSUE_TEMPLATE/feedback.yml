@@ -1,0 +1,42 @@
+name: 试玩反馈
+description: 玩后感受、卡点、节奏与是否愿意再玩
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        《赎身》还在开发中。真话比夸奖有用，尤其是你在哪一刻想关掉、哪一句话让你出戏。
+  - type: dropdown
+    id: replay
+    attributes:
+      label: 如果现在多给你半小时，你会继续玩吗？
+      options:
+        - 会，想继续
+        - 可能会，看之后有没有空
+        - 不会，暂时不想
+    validations:
+      required: true
+  - type: input
+    id: stopped
+    attributes:
+      label: 你大概玩到哪一天 / 哪个场景
+      placeholder: 例如 第 12 天 / 第一次对质 / 月结
+  - type: textarea
+    id: liked
+    attributes:
+      label: 最有感觉的一幕
+      placeholder: 哪句话、哪个人、哪个选择让你记住了？
+  - type: textarea
+    id: stuck
+    attributes:
+      label: 哪里卡住或看不懂
+      placeholder: 装袋没看懂 / 不知道去哪 / 选项不知道区别...
+  - type: textarea
+    id: cut
+    attributes:
+      label: 哪一段让你想快进或关掉
+  - type: textarea
+    id: other
+    attributes:
+      label: 还想说什么

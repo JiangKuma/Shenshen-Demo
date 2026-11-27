@@ -1,0 +1,55 @@
+name: 运行问题
+description: 启动失败、卡住、闪退、画面或操作异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢测试。请尽量写清“怎么复现”，不要上传包含个人信息的截图或存档。
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 23H2 x64
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: 试玩包版本
+      placeholder: r10
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 1. 解压... 2. 双击... 3. 走到...
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么
+      placeholder: 黑屏 / 报错 / 卡在选择 / 字被挡住...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你原本期待发生什么
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或日志
+      description: 可直接拖拽图片；请先确认没有个人信息。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 已核对下载包 SHA-256
+          required: true
+        - label: 已尝试重新解压到新目录
+          required: true
