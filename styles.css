@@ -297,6 +297,10 @@ h1 {
   padding: 120px 0;
   border-top: 1px solid var(--line);
 }
+.play h2 {
+  font-size: clamp(40px, 5vw, 64px);
+  text-wrap: balance;
+}
 .play-copy > p:not(.section-kicker) {
   max-width: 620px;
   color: var(--muted);
