@@ -8,11 +8,11 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r14**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r17**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
-- 压缩包约 58.2 MB，解压后 exe 约 130.9 MB
+- 压缩包约 56.9 MB，解压后 exe 约 130.9 MB
 - 未签名；SmartScreen 拦截时选择「更多信息 → 仍要运行」
 - 开发试玩版，存档格式在正式发布前仍可能调整
 
@@ -22,6 +22,7 @@
 - 12 个月的营运与储蓄压力，6 种结局
 - 12 个固定角色事件与多组人物关系回响
 - 把对话里拿到的证据转成卡牌，在限时对质里拆穿口径
+- 对话推进后可按 `L` 翻回最近 40 句留档，长段落和人物线不再读过就消失
 - 七张地图各有不同脚下材质，对话时镜头会向说话人推近
 - 会议室补上木格顶棚、黄铜地毯内框、入口长毯和整套会议陈设
 - 茶水间补上木梁、黄铜灯轨、石材墙砖、水槽与吊柜灯带
@@ -33,6 +34,7 @@
 - `WASD` / 方向键：移动
 - `Shift`：加速
 - `E`：交互、继续对话、确认
+- `L`：打开 / 合上对话留档
 - `Esc`：返回、关闭面板
 - 鼠标可点击场景物件、对话选项与界面按钮
 
@@ -50,20 +52,22 @@
 
 ![对质装袋](assets/duel-pack.png)
 
+![对话留档](assets/dialogue-log.png)
+
 ![结局档案](assets/ending.png)
 
 ## 校验
 
-r14 压缩包 SHA-256：
+r17 压缩包 SHA-256：
 
 ```text
-B2221E25…5DE84A9B
+A0809107F3E4103A3C23B90DEB3521ED8386D101660A3260FC9BEAFDDA30F352
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-FD7C035B7C183B42C7C4D451E4187AA61E3AE9C02A0B7E36E913DCC4C0F3D99C
+913FE26835D21F0307F671602B30FE8A90AAA0C8DFFB65F850715005A4C423CA
 ```
 
 ## 说明
