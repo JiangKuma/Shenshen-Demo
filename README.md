@@ -8,7 +8,7 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r17**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r18**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
@@ -23,6 +23,7 @@
 - 12 个固定角色事件与多组人物关系回响
 - 把对话里拿到的证据转成卡牌，在限时对质里拆穿口径
 - 对话推进后可按 `L` 翻回最近 40 句留档，长段落和人物线不再读过就消失
+- 按 `F` 开启对话自动播放；遇到选项会停下等你选，不会替你做决定
 - 七张地图各有不同脚下材质，对话时镜头会向说话人推近
 - 会议室补上木格顶棚、黄铜地毯内框、入口长毯和整套会议陈设
 - 茶水间补上木梁、黄铜灯轨、石材墙砖、水槽与吊柜灯带
@@ -35,6 +36,7 @@
 - `Shift`：加速
 - `E`：交互、继续对话、确认
 - `L`：打开 / 合上对话留档
+- `F`：开启 / 关闭对话自动播放
 - `Esc`：返回、关闭面板
 - 鼠标可点击场景物件、对话选项与界面按钮
 
@@ -54,20 +56,22 @@
 
 ![对话留档](assets/dialogue-log.png)
 
+![对话自动播放](assets/dialogue-auto.png)
+
 ![结局档案](assets/ending.png)
 
 ## 校验
 
-r17 压缩包 SHA-256：
+r18 压缩包 SHA-256：
 
 ```text
-A0809107F3E4103A3C23B90DEB3521ED8386D101660A3260FC9BEAFDDA30F352
+16FA04592F602173620349D9F92E6000DF68BA17D785DF3DF0283E5D63AAC6C9
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-913FE26835D21F0307F671602B30FE8A90AAA0C8DFFB65F850715005A4C423CA
+AA6258EA1859B92DD20CFE96BA485EAC1703A4E67EFB464020AE7B887558D0C9
 ```
 
 ## 说明
