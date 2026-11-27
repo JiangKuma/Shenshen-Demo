@@ -8,7 +8,7 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r12**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r13**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
@@ -21,7 +21,9 @@
 - 四章主线、35 场剧情、291 个对白节点
 - 12 个月的营运与储蓄压力，6 种结局
 - 12 个固定角色事件与多组人物关系回响
-- 把对话里拿到的证据转成卡牌，在限时对质里拆穿口径`n- 七张地图各有不同脚下材质，对话时镜头会向说话人推近
+- 把对话里拿到的证据转成卡牌，在限时对质里拆穿口径
+- 七张地图各有不同脚下材质，对话时镜头会向说话人推近
+- 会议室补上木格顶棚、黄铜地毯内框、入口长毯和整套会议陈设
 - 主菜单的「试玩 5 分钟 Demo」可从第 3 天直接进入，不写正式存档
 
 ## 操作
@@ -40,22 +42,24 @@
 
 ![领导办公室](assets/boss-office.png)
 
+![会议室](assets/world-meeting.png)
+
 ![对质装袋](assets/duel-pack.png)
 
 ![结局档案](assets/ending.png)
 
 ## 校验
 
-r12 压缩包 SHA-256：
+r13 压缩包 SHA-256：
 
 ```text
-B0A4383A4E8623E27D351FE1061C11CE453D19467F9A0FE70483F3BC4E068958
+7D22DD5E159F4A57E4B591B6835A9CDCD22372BD97B569B22BA87BFD0F967BF2
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-BC764194AACBB398199BE06729B26A018438DD0AD04B78DA2D6FE8FC69424158
+CCA50D13060B14D7D820A2E2CF4FA8C3B79E9986E5F6A3B4E865BFCA9708CABF
 ```
 
 ## 说明
