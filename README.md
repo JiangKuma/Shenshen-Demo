@@ -8,7 +8,7 @@
 
 ## 下载
 
-[**下载 Windows 试玩版 r18**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
+[**下载 Windows 试玩版 r19**](https://github.com/JiangKuma/Shenshen-Demo/releases/latest)
 
 - Windows 10 / 11 x64
 - 解压后双击 `赎身.exe`，无需安装
@@ -25,6 +25,7 @@
 - 对话推进后可按 `L` 翻回最近 40 句留档，长段落和人物线不再读过就消失
 - 按 `F` 开启对话自动播放；遇到选项会停下等你选，不会替你做决定
 - 七张地图各有不同脚下材质，对话时镜头会向说话人推近
+- 七张地图各有一套程序化环境底噪：空调、冰箱、冷柜、风声与地铁进站声会随地点变化
 - 会议室补上木格顶棚、黄铜地毯内框、入口长毯和整套会议陈设
 - 茶水间补上木梁、黄铜灯轨、石材墙砖、水槽与吊柜灯带
 - 地铁站补上外露顶棚、站台信息层、售卖机灯箱、闸机状态灯与更克制的盲道
@@ -62,16 +63,16 @@
 
 ## 校验
 
-r18 压缩包 SHA-256：
+r19 压缩包 SHA-256：
 
 ```text
-16FA04592F602173620349D9F92E6000DF68BA17D785DF3DF0283E5D63AAC6C9
+0A23B9FD6385EA3F15D27BE7B5B9E7B4CF967F518628FEA02F87D3C55F73304A
 ```
 
 包内 `赎身.exe` SHA-256：
 
 ```text
-AA6258EA1859B92DD20CFE96BA485EAC1703A4E67EFB464020AE7B887558D0C9
+DA45456707FCBF6947EF810D3C148DB525E94B1D94F05AC48914BF10FAD540BE
 ```
 
 ## 说明
